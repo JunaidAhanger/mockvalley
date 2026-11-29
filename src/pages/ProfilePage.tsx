@@ -34,46 +34,55 @@ export function ProfilePage({
       <section className="profile-card">
         <p className="eyebrow">Account</p>
         <h1 className="app-title">Your Profile</h1>
+        <p className="profile-thanks">Thank you for being a member of MockValley.</p>
 
-        <div className="profile-row">
-          <span className="profile-label">Email</span>
-          <strong className="profile-value">{email || "Signed-in Google User"}</strong>
+        <div className="profile-details">
+          <div className="profile-row">
+            <span className="profile-label">Email</span>
+            <strong className="profile-value">{email || "Signed-in Google User"}</strong>
+          </div>
+
+          <div className="profile-row">
+            <span className="profile-label">Plan Status</span>
+            <span className={`plan-pill ${isPaid ? "is-paid" : "is-free"}`}>
+              {isPaid ? "Paid (Active Pass)" : "Free Plan (10 questions / topic)"}
+            </span>
+          </div>
         </div>
 
-        <div className="profile-row">
-          <span className="profile-label">Plan Status</span>
-          <span className={`plan-pill ${isPaid ? "is-paid" : "is-free"}`}>
-            {isPaid ? "Paid (Active 3-Month Pass)" : "Free Plan (10 questions / topic)"}
-          </span>
-        </div>
+        <div className="profile-actions">
+          {!isPaid && (
+            <button
+              type="button"
+              className="step-btn primary-step"
+              style={{ width: "100%" }}
+              onClick={onOpenUpgrade}
+            >
+              View Pass Details
+            </button>
+          )}
 
-        {!isPaid && (
+          {error && (
+            <div className="error-card" role="alert" style={{ margin: 0 }}>
+              <p style={{ margin: 0 }}>{error}</p>
+            </div>
+          )}
+
           <button
             type="button"
-            className="step-btn primary-step"
-            style={{ width: "100%", marginTop: 14 }}
-            onClick={onOpenUpgrade}
+            className="logout-btn"
+            disabled={signingOut}
+            onClick={handleLogout}
           >
-            View 3-Month Pass Details
+            {signingOut ? "Signing out..." : "Log Out"}
           </button>
-        )}
+        </div>
 
-        {error && (
-          <div className="error-card" role="alert" style={{ marginTop: 12 }}>
-            <p style={{ margin: 0 }}>{error}</p>
+        {onOpenLegal && (
+          <div className="profile-footer-links">
+            <LegalLinksRow compact onOpenDoc={onOpenLegal} />
           </div>
         )}
-
-        <button
-          type="button"
-          className="logout-btn"
-          disabled={signingOut}
-          onClick={handleLogout}
-        >
-          {signingOut ? "Signing out..." : "Log Out"}
-        </button>
-
-        {onOpenLegal && <LegalLinksRow compact onOpenDoc={onOpenLegal} />}
       </section>
     </main>
   );

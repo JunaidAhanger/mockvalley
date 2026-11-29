@@ -646,6 +646,94 @@ body {
   flex-wrap: wrap;
 }
 
+.profile-thanks {
+  margin: 8px 0 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f0fdfa;
+  border: 1px solid #ccfbf1;
+  color: var(--primary-dark);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+}
+
+.profile-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.profile-value {
+  font-size: 0.98rem;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.plan-pill {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.plan-pill.is-free {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.plan-pill.is-paid {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.logout-btn {
+  width: 100%;
+  min-height: 48px;
+  border-radius: 12px;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #991b1b;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.logout-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.profile-footer-links {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
 /* === Task 8: Exam Mode, Timer, 4-State Palette & Review === */
 
 .exam-meta-box {
@@ -1043,10 +1131,6 @@ body {
   color: #334155;
 }
 
-.app-footer {
-  padding: 6px 16px 14px;
-}
-
 .app-footer-links,
 .inline-legal-links {
   display: flex;
@@ -1054,7 +1138,6 @@ body {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  margin-top: 10px;
 }
 
 .legal-text-link {
