@@ -1,7 +1,7 @@
 import { Suspense, lazy, useEffect, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { BottomNav, type NavTab } from "./components/BottomNav";
-import { type LegalDocKey } from "./components/LegalLinksRow";
+import { LegalLinksRow, type LegalDocKey } from "./components/LegalLinksRow";
 import { WelcomeModal, hasSeenWelcome, markWelcomeSeen } from "./components/WelcomeModal";
 import {
   checkIsPaid,
@@ -51,6 +51,7 @@ type ScreenMode = "nav" | "upgrade" | "plan" | "legal" | "not-found";
 
 export function App() {
   const [activeTab, setActiveTab] = useState<NavTab>("home");
+  const [tabReloadKey, setTabReloadKey] = useState(0);
   const [screenMode, setScreenMode] = useState<ScreenMode>("nav");
   const [legalDoc, setLegalDoc] = useState<LegalDocKey>("terms");
   const [showWelcome, setShowWelcome] = useState<boolean>(() => !hasSeenWelcome());
@@ -95,6 +96,12 @@ export function App() {
       unsubscribe();
     };
   }, []);
+
+  const handleSelectNavTab = (tab: NavTab) => {
+    setScreenMode("nav");
+    setActiveTab(tab);
+    setTabReloadKey((k) => k + 1);
+  };
 
   const handleOpenLegal = (doc: LegalDocKey) => {
     setLegalDoc(doc);
@@ -193,7 +200,12 @@ export function App() {
           />
         );
       }
-      return <CurrentAffairsPage onOpenUpgrade={() => setScreenMode("upgrade")} />;
+      return (
+        <CurrentAffairsPage
+          key={`current-affairs-${tabReloadKey}`}
+          onOpenUpgrade={() => setScreenMode("upgrade")}
+        />
+      );
     }
 
     if (activeTab === "practice") {
@@ -205,7 +217,12 @@ export function App() {
           />
         );
       }
-      return <PracticePage onOpenUpgrade={() => setScreenMode("upgrade")} />;
+      return (
+        <PracticePage
+          key={`practice-${tabReloadKey}`}
+          onOpenUpgrade={() => setScreenMode("upgrade")}
+        />
+      );
     }
 
     if (activeTab === "exam") {
@@ -217,7 +234,12 @@ export function App() {
           />
         );
       }
-      return <ExamPage onOpenUpgrade={() => setScreenMode("upgrade")} />;
+      return (
+        <ExamPage
+          key={`exam-${tabReloadKey}`}
+          onOpenUpgrade={() => setScreenMode("upgrade")}
+        />
+      );
     }
 
     if (activeTab === "profile") {
@@ -273,14 +295,15 @@ export function App() {
         {renderScreen()}
       </Suspense>
 
+      <footer className="app-footer">
+        <LegalLinksRow onOpenDoc={handleOpenLegal} />
+      </footer>
+
       <WelcomeModal isOpen={showWelcome} onDismiss={handleDismissWelcome} />
 
       <BottomNav
         activeTab={screenMode === "nav" ? activeTab : "profile"}
-        onSelectTab={(tab) => {
-          setScreenMode("nav");
-          setActiveTab(tab);
-        }}
+        onSelectTab={handleSelectNavTab}
       />
     </div>
   );
