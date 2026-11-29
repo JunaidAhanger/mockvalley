@@ -8,6 +8,7 @@ import {
   onAuthStateChange,
 } from "./lib/practiceApi";
 import { isSupabaseConfigured } from "./lib/supabase";
+import { CurrentAffairsPage } from "./pages/CurrentAffairsPage";
 import { HomePage } from "./pages/HomePage";
 import { LoginPage } from "./pages/LoginPage";
 import { MyPlanPage } from "./pages/MyPlanPage";
@@ -66,16 +67,12 @@ export function App() {
     setScreenMode("nav");
     setActiveTab(tab);
 
-    if (tab === "home" || tab === "practice" || tab === "profile") {
+    if (tab === "home" || tab === "practice" || tab === "current-affairs" || tab === "profile") {
       setPlaceholderNote(null);
       return;
     }
 
-    const labels: Record<"current-affairs" | "exam", string> = {
-      "current-affairs": "Current Affairs month picker will be built in a later step.",
-      exam: "Timed Exam Mode will be built in a later step.",
-    };
-    setPlaceholderNote(labels[tab]);
+    setPlaceholderNote("Timed Exam Mode will be built in a later step.");
   };
 
   const renderScreen = () => {
@@ -122,6 +119,13 @@ export function App() {
           onOpenMyPlan={() => setScreenMode("plan")}
         />
       );
+    }
+
+    if (activeTab === "current-affairs") {
+      if (!user) {
+        return <LoginPage reasonMessage="Sign in with Google to view Current Affairs." />;
+      }
+      return <CurrentAffairsPage onOpenUpgrade={() => setScreenMode("upgrade")} />;
     }
 
     if (activeTab === "practice") {

@@ -427,6 +427,23 @@ export function PracticePage({ onOpenUpgrade }: PracticePageProps) {
                       : `Wrong — Correct Answer: ${currentReview.correct}`}
                   </p>
                   <p className="feedback-explanation">{currentReview.explanation}</p>
+
+                  {(currentQuestion.source || currentQuestion.last_verified) && (
+                    <p className="source-meta">
+                      {currentQuestion.source && (
+                        <span>
+                          <strong>Source:</strong> {currentQuestion.source}
+                        </span>
+                      )}
+                      {currentQuestion.source && currentQuestion.last_verified && " • "}
+                      {currentQuestion.last_verified && (
+                        <span>
+                          <strong>Last verified:</strong> {currentQuestion.last_verified}
+                        </span>
+                      )}
+                    </p>
+                  )}
+
                   <button
                     type="button"
                     className="retry-btn"

@@ -54,3 +54,21 @@ export interface ActivePassSummary {
   status: string;
   razorpay_payment_id: string;
 }
+
+export interface CurrentAffairsMonth {
+  id: string;
+  label: string;
+  order: number;
+  question_count: number;
+  is_locked: boolean;
+  is_latest: boolean;
+}
+
+export interface PracticeQuestion {
+  id: string;
+  question: string;
+  options: Record<OptionKey, string>;
+  difficulty: DifficultyLevel;
+  source?: string;
+  last_verified?: string;
+}

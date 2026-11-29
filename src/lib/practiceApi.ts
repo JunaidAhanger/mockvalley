@@ -3,6 +3,7 @@ import { supabase } from "./supabase";
 import {
   QuotaReachedError,
   type AnswerReview,
+  type CurrentAffairsMonth,
   type DifficultyFilter,
   type OptionKey,
   type PracticeQuestion,
@@ -162,4 +163,36 @@ export async function submitPracticeAnswer(
     selected,
     ...rows[0],
   };
+}
+export async function fetchCurrentAffairsMonths(): Promise<CurrentAffairsMonth[]> {
+  if (!supabase) {
+    throw new Error("Supabase is not configured.");
+  }
+
+  const { data, error } = await supabase.rpc("get_current_affairs_months");
+  if (error) {
+    throw new Error(`Could not load current affairs months: ${error.message}`);
+  }
+  return (data ?? []) as CurrentAffairsMonth[];
+}
+
+export async function fetchCurrentAffairsQuestionIds(
+  monthId: string,
+  difficulty: DifficultyFilter
+): Promise<string[]> {
+  if (!supabase) {
+    throw new Error("Supabase is not configured.");
+  }
+
+  const { data, error } = await supabase.rpc("get_current_affairs_question_list", {
+    p_month_id: monthId,
+    p_difficulty: difficulty,
+  });
+
+  if (error) {
+    throw new Error(`Could not load current affairs questions: ${error.message}`);
+  }
+
+  const rows = (data ?? []) as Array<{ question_id: string; total_count: number }>;
+  return rows.map((row) => row.question_id);
 }
