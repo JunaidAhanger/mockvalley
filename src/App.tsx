@@ -1,7 +1,7 @@
 import { Suspense, lazy, useEffect, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { BottomNav, type NavTab } from "./components/BottomNav";
-import { LegalLinksRow, type LegalDocKey } from "./components/LegalLinksRow";
+import type { LegalDocKey } from "./components/LegalLinksRow";
 import { WelcomeModal, hasSeenWelcome, markWelcomeSeen } from "./components/WelcomeModal";
 import {
   checkIsPaid,
@@ -294,10 +294,6 @@ export function App() {
       >
         {renderScreen()}
       </Suspense>
-
-      <footer className="app-footer">
-        <LegalLinksRow onOpenDoc={handleOpenLegal} />
-      </footer>
 
       <WelcomeModal isOpen={showWelcome} onDismiss={handleDismissWelcome} />
 
