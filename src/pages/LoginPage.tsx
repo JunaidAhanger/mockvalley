@@ -1,11 +1,13 @@
 import { useState } from "react";
+import { LegalLinksRow, type LegalDocKey } from "../components/LegalLinksRow";
 import { signInWithGoogle } from "../lib/practiceApi";
 
 interface LoginPageProps {
   reasonMessage?: string | null;
+  onOpenLegal?: (doc: LegalDocKey) => void;
 }
 
-export function LoginPage({ reasonMessage }: LoginPageProps) {
+export function LoginPage({ reasonMessage, onOpenLegal }: LoginPageProps) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -44,6 +46,8 @@ export function LoginPage({ reasonMessage }: LoginPageProps) {
         >
           {loading ? "Redirecting to Google..." : "Continue with Google"}
         </button>
+
+        {onOpenLegal && <LegalLinksRow compact onOpenDoc={onOpenLegal} />}
       </section>
     </main>
   );

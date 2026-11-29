@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { LegalLinksRow, type LegalDocKey } from "../components/LegalLinksRow";
 import {
   createRazorpayOrder,
   fetchCurrentPass,
@@ -12,6 +13,7 @@ interface MyPlanPageProps {
   isPaid?: boolean;
   onPassStateChanged?: (isPaid: boolean) => void;
   onBackToPractice?: () => void;
+  onOpenLegal?: (doc: LegalDocKey) => void;
 }
 
 type CheckoutBanner =
@@ -24,6 +26,7 @@ export function MyPlanPage({
   isPaid,
   onPassStateChanged,
   onBackToPractice,
+  onOpenLegal,
 }: MyPlanPageProps) {
   const [plans, setPlans] = useState<PlanItem[]>([]);
   const [currentPass, setCurrentPass] = useState<ActivePassSummary | null>(null);
@@ -246,6 +249,8 @@ export function MyPlanPage({
           );
         })}
       </section>
+
+      {onOpenLegal && <LegalLinksRow compact onOpenDoc={onOpenLegal} />}
     </main>
   );
 }
