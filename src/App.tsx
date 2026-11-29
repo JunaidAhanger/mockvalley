@@ -234,6 +234,7 @@ export function App() {
           email={user.email ?? null}
           isPaid={isPaid}
           onOpenUpgrade={() => setScreenMode("plan")}
+          onOpenLegal={handleOpenLegal}
         />
       );
     }
@@ -272,9 +273,11 @@ export function App() {
         {renderScreen()}
       </Suspense>
 
-      <footer className="app-footer">
-        <LegalLinksRow onOpenDoc={handleOpenLegal} />
-      </footer>
+      {!user && (
+        <footer className="app-footer">
+          <LegalLinksRow onOpenDoc={handleOpenLegal} />
+        </footer>
+      )}
 
       <WelcomeModal isOpen={showWelcome} onDismiss={handleDismissWelcome} />
 

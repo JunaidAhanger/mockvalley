@@ -7,17 +7,23 @@ interface LegalLinksRowProps {
 
 export function LegalLinksRow({ onOpenDoc, compact = false }: LegalLinksRowProps) {
   return (
-    <div className={compact ? "inline-legal-links" : "app-footer-links"} aria-label="Legal and support links">
-      <button type="button" className="link-pill-btn" onClick={() => onOpenDoc("terms")}>
-        Terms of Use
+    <div
+      className={compact ? "inline-legal-links" : "app-footer-links"}
+      aria-label="Legal and support links"
+    >
+      <button type="button" className="legal-text-link" onClick={() => onOpenDoc("terms")}>
+        Terms
       </button>
-      <button type="button" className="link-pill-btn" onClick={() => onOpenDoc("privacy")}>
-        Privacy Policy
+      <span className="legal-sep" aria-hidden="true">·</span>
+      <button type="button" className="legal-text-link" onClick={() => onOpenDoc("privacy")}>
+        Privacy
       </button>
-      <button type="button" className="link-pill-btn" onClick={() => onOpenDoc("refund")}>
-        Refund Policy
+      <span className="legal-sep" aria-hidden="true">·</span>
+      <button type="button" className="legal-text-link" onClick={() => onOpenDoc("refund")}>
+        Refunds
       </button>
-      <button type="button" className="link-pill-btn" onClick={() => onOpenDoc("contact")}>
+      <span className="legal-sep" aria-hidden="true">·</span>
+      <button type="button" className="legal-text-link" onClick={() => onOpenDoc("contact")}>
         Contact
       </button>
     </div>

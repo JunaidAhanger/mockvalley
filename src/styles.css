@@ -984,6 +984,7 @@ body {
   font-size: 0.86rem;
   color: var(--muted);
 }
+
 /* === Task 9: Error Reporting, Legal Pages, Welcome & Accessibility === */
 
 .report-err-btn {
@@ -1043,27 +1044,43 @@ body {
 }
 
 .app-footer {
-  padding: 8px 16px 16px;
+  padding: 6px 16px 14px;
 }
 
 .app-footer-links,
 .inline-legal-links {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
 }
 
-.link-pill-btn {
-  min-height: 44px;
-  padding: 8px 12px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--primary-dark);
-  font-size: 0.85rem;
-  font-weight: 600;
+.legal-text-link {
+  background: none;
+  border: 0;
+  padding: 6px 4px;
+  min-height: 36px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
   cursor: pointer;
+}
+
+.legal-text-link:hover,
+.legal-text-link:focus-visible {
+  color: var(--primary);
+}
+
+.legal-sep {
+  color: var(--muted);
+  opacity: 0.55;
+  font-size: 0.78rem;
+  user-select: none;
 }
 
 .welcome-section {

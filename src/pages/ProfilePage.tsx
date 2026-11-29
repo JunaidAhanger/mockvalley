@@ -1,13 +1,20 @@
 import { useState } from "react";
+import { LegalLinksRow, type LegalDocKey } from "../components/LegalLinksRow";
 import { signOutUser } from "../lib/practiceApi";
 
 interface ProfilePageProps {
   email: string | null;
   isPaid: boolean;
   onOpenUpgrade: () => void;
+  onOpenLegal?: (doc: LegalDocKey) => void;
 }
 
-export function ProfilePage({ email, isPaid, onOpenUpgrade }: ProfilePageProps) {
+export function ProfilePage({
+  email,
+  isPaid,
+  onOpenUpgrade,
+  onOpenLegal,
+}: ProfilePageProps) {
   const [signingOut, setSigningOut] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -65,6 +72,8 @@ export function ProfilePage({ email, isPaid, onOpenUpgrade }: ProfilePageProps) 
         >
           {signingOut ? "Signing out..." : "Log Out"}
         </button>
+
+        {onOpenLegal && <LegalLinksRow compact onOpenDoc={onOpenLegal} />}
       </section>
     </main>
   );
