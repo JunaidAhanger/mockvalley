@@ -1,0 +1,752 @@
+[
+  {
+    "id": "Q-000101",
+    "status": "active",
+    "is_free": true,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Which climatic type broadly characterizes the plains of Jammu?",
+    "options": {
+      "A": "Subtropical",
+      "B": "Alpine tundra",
+      "C": "Equatorial",
+      "D": "Marine west coast"
+    },
+    "correct": "A",
+    "explanation": "The Jammu plains have a subtropical climate marked by hot summers, monsoon rainfall, and cool winters.",
+    "option_notes": {
+      "B": "Alpine tundra occurs at high mountain elevations rather than the Jammu plains.",
+      "C": "Equatorial climates are found near the equator with year-round high heat and heavy rain.",
+      "D": "Marine west coast climates are typical of mid-latitude coastal zones shaped by ocean currents."
+    },
+    "source": "India Meteorological Department / J&K Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "jammu", "subtropical"]
+  },
+  {
+    "id": "Q-000102",
+    "status": "active",
+    "is_free": true,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Which weather system brings winter rainfall and snowfall to Jammu and Kashmir?",
+    "options": {
+      "A": "Northeast trade winds",
+      "B": "Western disturbances",
+      "C": "Bay of Bengal cyclonic depressions",
+      "D": "Easterly jet streams"
+    },
+    "correct": "B",
+    "explanation": "Western disturbances are eastward-moving extratropical systems that bring winter rain and snow to Jammu and Kashmir.",
+    "option_notes": {
+      "A": "Northeast trade winds mainly affect peninsular and southeastern India in winter.",
+      "C": "Bay of Bengal depressions primarily influence eastern and central India.",
+      "D": "Easterly jet streams are linked to the summer monsoon circulation."
+    },
+    "source": "India Meteorological Department / NCERT Geography",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "western-disturbances", "winter"]
+  },
+  {
+    "id": "Q-000103",
+    "status": "active",
+    "is_free": true,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "In the traditional Kashmiri seasonal calendar, what is the local name for spring?",
+    "options": {
+      "A": "Harud",
+      "B": "Wandeh",
+      "C": "Sonth",
+      "D": "Shishur"
+    },
+    "correct": "C",
+    "explanation": "In the traditional Kashmiri seasonal calendar, spring is known as Sonth.",
+    "option_notes": {
+      "A": "Harud is the Kashmiri name for autumn.",
+      "B": "Wandeh refers to winter in Kashmir.",
+      "D": "Shishur refers to the severe cold / late-winter to early-spring cold spell."
+    },
+    "source": "Kashmir Geography & Cultural Calendar Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "kashmir", "seasons"]
+  },
+  {
+    "id": "Q-000104",
+    "status": "active",
+    "is_free": true,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "How many days does Chillai Kalan last in Kashmir?",
+    "options": {
+      "A": "20 days",
+      "B": "30 days",
+      "C": "10 days",
+      "D": "40 days"
+    },
+    "correct": "D",
+    "explanation": "Chillai Kalan is the 40-day period of peak winter cold in Kashmir, beginning in late December.",
+    "option_notes": {
+      "A": "Chillai Khurd is the following 20-day period of milder cold.",
+      "B": "Thirty days does not match the traditional 40-day length of Chillai Kalan.",
+      "C": "Chillai Bacha is the 10-day period after Chillai Khurd."
+    },
+    "source": "Kashmir Seasonal & Climate Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "chillai-kalan", "winter"]
+  },
+  {
+    "id": "Q-000105",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Which month is generally the warmest in the plains of Jammu?",
+    "options": {
+      "A": "June",
+      "B": "December",
+      "C": "January",
+      "D": "February"
+    },
+    "correct": "A",
+    "explanation": "Temperatures in the Jammu plains rise through spring and reach their peak around May–June before monsoon rains arrive.",
+    "option_notes": {
+      "B": "December is a winter month with much lower temperatures in Jammu.",
+      "C": "January is typically the coldest month in Jammu and Kashmir.",
+      "D": "February remains cool as winter shifts toward spring."
+    },
+    "source": "India Meteorological Department / J&K Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "jammu", "summer"]
+  },
+  {
+    "id": "Q-000106",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "What is the local name for autumn in the Kashmir Valley?",
+    "options": {
+      "A": "Grishm",
+      "B": "Harud",
+      "C": "Sonth",
+      "D": "Wandeh"
+    },
+    "correct": "B",
+    "explanation": "Harud is the Kashmiri term for autumn.",
+    "option_notes": {
+      "A": "Grishm refers to the hot/summer season rather than autumn.",
+      "C": "Sonth is the Kashmiri name for spring.",
+      "D": "Wandeh refers to winter."
+    },
+    "source": "Kashmir Geography & Cultural Calendar Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "harud", "kashmir"]
+  },
+  {
+    "id": "Q-000107",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Which winter period in Kashmir immediately follows Chillai Kalan?",
+    "options": {
+      "A": "Chillai Bacha",
+      "B": "Harud",
+      "C": "Chillai Khurd",
+      "D": "Sonth"
+    },
+    "correct": "C",
+    "explanation": "Chillai Khurd follows the 40-day Chillai Kalan and lasts for 20 days.",
+    "option_notes": {
+      "A": "Chillai Bacha comes after Chillai Khurd as the final 10-day winter spell.",
+      "B": "Harud is autumn, occurring earlier in the year.",
+      "D": "Sonth is spring, occurring after the winter spells end."
+    },
+    "source": "Kashmir Seasonal & Climate Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "chillai-khurd", "winter"]
+  },
+  {
+    "id": "Q-000108",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "What is the duration of Chillai Bacha in Kashmir's winter calendar?",
+    "options": {
+      "A": "40 days",
+      "B": "25 days",
+      "C": "5 days",
+      "D": "10 days"
+    },
+    "correct": "D",
+    "explanation": "Chillai Bacha is the 10-day winter period following Chillai Khurd.",
+    "option_notes": {
+      "A": "Forty days is the duration of Chillai Kalan.",
+      "B": "Twenty-five days does not match the traditional 10-day span of Chillai Bacha.",
+      "C": "Five days is shorter than the traditional 10-day period."
+    },
+    "source": "Kashmir Seasonal & Climate Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "chillai-bacha", "winter"]
+  },
+  {
+    "id": "Q-000109",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Which broad climatic category best describes the Kashmir Valley?",
+    "options": {
+      "A": "Temperate",
+      "B": "Hot desert",
+      "C": "Tropical wet evergreen",
+      "D": "Equatorial rainforest"
+    },
+    "correct": "A",
+    "explanation": "At its higher elevation and mountain-ringed setting, the Kashmir Valley has a temperate climate with distinct seasons.",
+    "option_notes": {
+      "B": "Hot desert climates lack the valley's seasonal precipitation and temperate character.",
+      "C": "Tropical wet evergreen climates occur in low-latitude tropical belts.",
+      "D": "Equatorial rainforest climates are found near the equator with constant warmth and rain."
+    },
+    "source": "India Meteorological Department / J&K Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "kashmir", "temperate"]
+  },
+  {
+    "id": "Q-000110",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "In which season does saffron typically flower in the Kashmir Valley?",
+    "options": {
+      "A": "Mid-winter",
+      "B": "Autumn",
+      "C": "Peak summer",
+      "D": "Early monsoon"
+    },
+    "correct": "B",
+    "explanation": "Saffron typically blooms in autumn (Harud), around October to early November.",
+    "option_notes": {
+      "A": "Saffron does not bloom in peak mid-winter cold.",
+      "C": "Peak summer is well before the autumn flowering window.",
+      "D": "Early monsoon is not the flowering season for Kashmir saffron."
+    },
+    "source": "J&K Agriculture & Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "easy",
+    "tags": ["climate", "saffron", "autumn"]
+  },
+  {
+    "id": "Q-000111",
+    "status": "active",
+    "is_free": true,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following statements about precipitation in Jammu and Kashmir:\n1. The plains of Jammu receive notable summer southwest monsoon rainfall.\n2. Western disturbances bring winter rain and snow to the region.\nWhich of the statements given above is/are correct?",
+    "options": {
+      "A": "Both 1 and 2",
+      "B": "1 only",
+      "C": "2 only",
+      "D": "Neither 1 nor 2"
+    },
+    "correct": "A",
+    "explanation": "Both statements are correct. Jammu plains experience clear summer monsoon rainfall, while western disturbances supply winter precipitation.",
+    "option_notes": {
+      "B": "Statement 2 is also correct; western disturbances bring winter rain and snow.",
+      "C": "Statement 1 is also correct; summer monsoon rain affects the Jammu plains.",
+      "D": "Both statements accurately reflect J&K's precipitation pattern."
+    },
+    "source": "India Meteorological Department / J&K Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "monsoon", "western-disturbances"]
+  },
+  {
+    "id": "Q-000112",
+    "status": "active",
+    "is_free": true,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following statements regarding the Kandi belt of Jammu:\n1. It lies along the foothills/Shiwalik zone.\n2. Its coarse, porous soils allow rapid drainage and make rain-fed farming sensitive to rainfall distribution.\nWhich of the statements given above is/are correct?",
+    "options": {
+      "A": "2 only",
+      "B": "Both 1 and 2",
+      "C": "Neither 1 nor 2",
+      "D": "1 only"
+    },
+    "correct": "B",
+    "explanation": "Both statements are correct. The Kandi zone along the foothills has coarse/gravelly deposits with quick drainage and moisture sensitivity.",
+    "option_notes": {
+      "A": "Statement 1 is also correct regarding the Kandi belt's position along the foothills.",
+      "C": "Both statements are accurate descriptions of the Kandi belt.",
+      "D": "Statement 2 is also correct; coarse deposits drain quickly and affect rain-fed crops."
+    },
+    "source": "J&K Geography & Agro-Climatic Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "kandi-belt", "jammu"]
+  },
+  {
+    "id": "Q-000113",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Why does the Kashmir Valley generally receive less rainfall from the summer southwest monsoon than the Jammu plains?",
+    "options": {
+      "A": "Coastal ghats block monsoon clouds before they cross central India",
+      "B": "Northeast trade winds push moisture south of the valley in summer",
+      "C": "High surrounding mountain ranges partially shield the enclosed valley from monsoon moisture",
+      "D": "Monsoon winds never carry moisture inland from the sea"
+    },
+    "correct": "C",
+    "explanation": "High mountain ranges surrounding the Kashmir Valley limit the reach of southwest monsoon rain compared to the exposed Jammu plains.",
+    "option_notes": {
+      "A": "Coastal ghats do not enclose the Kashmir Valley.",
+      "B": "Southwest monsoon winds—not northeast trade winds—drive the summer rainy season.",
+      "D": "Summer monsoon winds carry abundant moisture inland from surrounding seas."
+    },
+    "source": "India Meteorological Department / NCERT Geography",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "orography", "monsoon"]
+  },
+  {
+    "id": "Q-000114",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following pairs of Kashmir winter periods and their traditional lengths:\n1. Chillai Kalan — 40 days\n2. Chillai Khurd — 20 days\n3. Chillai Bacha — 10 days\nHow many of the pairs given above are correctly matched?",
+    "options": {
+      "A": "Only one",
+      "B": "Only two",
+      "C": "All three",
+      "D": "None"
+    },
+    "correct": "C",
+    "explanation": "All three pairs are correctly matched: Chillai Kalan (40 days), Chillai Khurd (20 days), and Chillai Bacha (10 days).",
+    "option_notes": {
+      "A": "More than one pair is correctly matched.",
+      "B": "All three pairs match the traditional 40–20–10 day sequence.",
+      "D": "All three pairs are accurate."
+    },
+    "source": "Kashmir Seasonal & Climate Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "winter", "chillai"]
+  },
+  {
+    "id": "Q-000115",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Which statement accurately describes temperature conditions across Jammu and Kashmir?",
+    "options": {
+      "A": "Elevation and relief create sharp temperature differences across relatively short distances",
+      "B": "Temperatures stay uniform across plains, hills, and high ranges throughout the year",
+      "C": "Higher mountain elevations are generally warmer than the Jammu plains in summer",
+      "D": "Seasonal temperature differences are negligible across the Union Territory"
+    },
+    "correct": "A",
+    "explanation": "Because Jammu and Kashmir spans low plains, hilly belts, and high mountain ranges, altitude and terrain produce marked temperature differences.",
+    "option_notes": {
+      "B": "Relief and elevation cause distinct temperature variations across zones.",
+      "C": "Higher elevations are generally cooler than the lower Jammu plains.",
+      "D": "Seasonal temperature swings across the region are pronounced."
+    },
+    "source": "India Meteorological Department / J&K Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "altitude", "temperature"]
+  },
+  {
+    "id": "Q-000116",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "How does winter snowfall on surrounding mountain slopes support water resources in Jammu and Kashmir?",
+    "options": {
+      "A": "It prevents river flows during spring and summer",
+      "B": "It stores moisture that melts gradually in warmer months to feed rivers and irrigation",
+      "C": "It blocks groundwater recharge across all lower valleys",
+      "D": "It eliminates any need for water conservation"
+    },
+    "correct": "B",
+    "explanation": "Mountain snowpack melts gradually as temperatures warm in spring and summer, feeding rivers, streams, and irrigation systems.",
+    "option_notes": {
+      "A": "Snowmelt supports river flows during warmer months rather than stopping them.",
+      "C": "Meltwater and runoff contribute to stream flow and groundwater recharge.",
+      "D": "Water management and conservation remain important despite seasonal snow storage."
+    },
+    "source": "J&K Water & Climate Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "snowfall", "hydrology"]
+  },
+  {
+    "id": "Q-000117",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following statements about autumn (Harud) in the Kashmir Valley:\n1. Clearer skies and crisp weather frequently return compared to peak rainy periods.\n2. It coincides with major autumn harvests, including saffron and late-season orchard crops.\nWhich of the statements given above is/are correct?",
+    "options": {
+      "A": "1 only",
+      "B": "2 only",
+      "C": "Both 1 and 2",
+      "D": "Neither 1 nor 2"
+    },
+    "correct": "C",
+    "explanation": "Both statements are correct. Harud is known for crisp weather and clearer stretches along with autumn harvests such as saffron and apples.",
+    "option_notes": {
+      "A": "Statement 2 is also correct; autumn is an important harvest period in Kashmir.",
+      "B": "Statement 1 is also correct; clearer skies are characteristic of Harud.",
+      "D": "Both statements are accurate."
+    },
+    "source": "Kashmir Geography & Agriculture Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "harud", "agriculture"]
+  },
+  {
+    "id": "Q-000118",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Why are winter western disturbances significant for agriculture in Jammu and Kashmir?",
+    "options": {
+      "A": "They deliver winter precipitation as rain and snow that supports rabi crops and moisture storage",
+      "B": "They occur only during the peak summer monsoon",
+      "C": "They are tropical cyclones forming over the Bay of Bengal in July",
+      "D": "They cause year-round drought across irrigated tracts"
+    },
+    "correct": "A",
+    "explanation": "Western disturbances bring winter rain and snow, supplying moisture for winter/rabi crops and building soil/snow moisture reserves.",
+    "option_notes": {
+      "B": "Western disturbances are a winter/pre-monsoon system, not a peak summer monsoon event.",
+      "C": "They are extratropical systems moving eastward from the west, not July Bay of Bengal cyclones.",
+      "D": "They bring precipitation rather than drought."
+    },
+    "source": "India Meteorological Department / NCERT Geography",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "western-disturbances", "agriculture"]
+  },
+  {
+    "id": "Q-000119",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Which seasonal contrast holds between the plains of Jammu and the Kashmir Valley?",
+    "options": {
+      "A": "Jammu plains have hotter summers and milder winters than the Kashmir Valley",
+      "B": "Kashmir Valley has hotter summers and warmer winters than the Jammu plains",
+      "C": "Both areas have identical average temperatures in every month",
+      "D": "Jammu plains remain buried under snow for six months each year"
+    },
+    "correct": "A",
+    "explanation": "The lower Jammu plains have hotter summers and milder winters, whereas the higher Kashmir Valley has cooler summers and colder winters.",
+    "option_notes": {
+      "B": "The Kashmir Valley is generally cooler in summer and colder in winter than the Jammu plains.",
+      "C": "Elevation and terrain produce clear temperature differences between them.",
+      "D": "Snowfall in Jammu is concentrated in higher hilly and mountainous areas rather than the plains."
+    },
+    "source": "India Meteorological Department / J&K Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "jammu", "kashmir"]
+  },
+  {
+    "id": "Q-000120",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following statements regarding the hilly/intermediate belt of Jammu:\n1. It lies between the lower plains and higher mountain ranges.\n2. Temperatures generally decrease with increasing altitude in this belt.\nWhich of the statements given above is/are correct?",
+    "options": {
+      "A": "1 only",
+      "B": "2 only",
+      "C": "Both 1 and 2",
+      "D": "Neither 1 nor 2"
+    },
+    "correct": "C",
+    "explanation": "Both statements are correct. Moving upward from the Jammu plains into the hilly belt lowers temperatures and creates transitional conditions.",
+    "option_notes": {
+      "A": "Statement 2 is also correct; higher altitude brings cooler temperatures.",
+      "B": "Statement 1 is also correct; the hilly zone sits between the plains and higher ranges.",
+      "D": "Both statements accurately describe this belt."
+    },
+    "source": "J&K Geography & Agro-Climatic Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "moderate",
+    "tags": ["climate", "intermediate-zone", "jammu"]
+  },
+  {
+    "id": "Q-000121",
+    "status": "active",
+    "is_free": true,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following statements:\n1. Western disturbances are extratropical weather systems that move generally eastward.\n2. Heavy winter precipitation from strong western disturbances can temporarily disrupt road links and mountain passes in Jammu and Kashmir.\nWhich of the statements given above is/are correct?",
+    "options": {
+      "A": "Both 1 and 2",
+      "B": "1 only",
+      "C": "2 only",
+      "D": "Neither 1 nor 2"
+    },
+    "correct": "A",
+    "explanation": "Both statements are correct. Western disturbances move eastward toward northwest India and intense winter snow/rain can disrupt passes and highways.",
+    "option_notes": {
+      "B": "Statement 2 is also correct; heavy winter snow/rain frequently disrupts mountain transport.",
+      "C": "Statement 1 is also correct; western disturbances are eastward-moving extratropical systems.",
+      "D": "Both statements are factually correct."
+    },
+    "source": "India Meteorological Department / J&K Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "western-disturbances", "transport"]
+  },
+  {
+    "id": "Q-000122",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Arrange the following winter sub-periods of Kashmir in chronological order from earliest to latest:\n1. Chillai Bacha\n2. Chillai Kalan\n3. Chillai Khurd\nSelect the correct sequence using the codes given below:",
+    "options": {
+      "A": "1 - 3 - 2",
+      "B": "2 - 3 - 1",
+      "C": "3 - 2 - 1",
+      "D": "2 - 1 - 3"
+    },
+    "correct": "B",
+    "explanation": "The traditional sequence is Chillai Kalan (40 days, starting late December), followed by Chillai Khurd (20 days), and then Chillai Bacha (10 days).",
+    "option_notes": {
+      "A": "Chillai Bacha occurs last in the 40–20–10 day sequence, not first.",
+      "C": "Chillai Kalan begins first in late December, ahead of Chillai Khurd.",
+      "D": "Chillai Khurd comes before Chillai Bacha rather than after it."
+    },
+    "source": "Kashmir Seasonal & Climate Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "chronology", "chillai"]
+  },
+  {
+    "id": "Q-000123",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following statements regarding seasonal rainfall in Jammu and Kashmir:\n1. Unlike peninsular India, where summer monsoon accounts for the overwhelming share of annual rain, winter systems contribute substantially to J&K's precipitation.\n2. Monsoon rainfall in the Jammu division occurs primarily in the summer monsoon season rather than mid-winter.\nWhich of the statements given above is/are correct?",
+    "options": {
+      "A": "2 only",
+      "B": "1 only",
+      "C": "Both 1 and 2",
+      "D": "Neither 1 nor 2"
+    },
+    "correct": "C",
+    "explanation": "Both statements are correct. Northwest India combines summer monsoon rain with significant winter/spring precipitation from western disturbances.",
+    "option_notes": {
+      "A": "Statement 1 is also correct; winter systems play a prominent role compared to peninsular India.",
+      "B": "Statement 2 is also correct; monsoon rainfall occurs in the summer monsoon season.",
+      "D": "Both statements are accurate."
+    },
+    "source": "India Meteorological Department / NCERT Geography",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "precipitation", "monsoon"]
+  },
+  {
+    "id": "Q-000124",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Which factor most directly accounts for sharp temperature differences between places at comparable latitudes in Jammu and Kashmir?",
+    "options": {
+      "A": "Longitude alone without relief or elevation change",
+      "B": "Differences in elevation and mountain relief sheltering",
+      "C": "Complete absence of solar angle variation across the year",
+      "D": "Identical soil moisture and slope across all elevations"
+    },
+    "correct": "B",
+    "explanation": "Elevation (lapse rate) and mountain relief strongly shape temperature and airflow over relatively short horizontal distances in rugged terrain.",
+    "option_notes": {
+      "A": "Longitude by itself does not control temperature the way altitude and relief do.",
+      "C": "Solar angle and day length vary across seasons and latitudes.",
+      "D": "Slope, exposure, and soil moisture vary across elevations."
+    },
+    "source": "NCERT Geography / J&K Physical Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "lapse-rate", "topography"]
+  },
+  {
+    "id": "Q-000125",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following pairs:\n1. Sonth — Spring in Kashmir\n2. Harud — Autumn in Kashmir\n3. Chillai Kalan — 40-day peak winter period\nWhich of the pairs given above is/are correctly matched?",
+    "options": {
+      "A": "1 and 2 only",
+      "B": "2 and 3 only",
+      "C": "1, 2 and 3",
+      "D": "1 and 3 only"
+    },
+    "correct": "C",
+    "explanation": "All three pairs are correctly matched according to traditional Kashmiri seasonal usage.",
+    "option_notes": {
+      "A": "Pair 3 is also correct; Chillai Kalan is the 40-day peak winter period.",
+      "B": "Pair 1 is also correct; Sonth refers to spring in Kashmir.",
+      "D": "Pair 2 is also correct; Harud refers to autumn in Kashmir."
+    },
+    "source": "Kashmir Seasonal & Climate Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "matching", "seasons"]
+  },
+  {
+    "id": "Q-000126",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Why can untimely rain, hail, or prolonged wetness during sensitive orchard stages harm horticulture in Kashmir?",
+    "options": {
+      "A": "It turns orchard soil permanently into coastal sand dunes",
+      "B": "It can damage blossoms or fruit and encourage fungal diseases",
+      "C": "It stops all regional rivers from flowing in winter",
+      "D": "It permanently erases mountain passes"
+    },
+    "correct": "B",
+    "explanation": "Untimely rain, hail, or excess moisture during blossom or harvest can injure blossoms/fruit and increase fungal disease risk.",
+    "option_notes": {
+      "A": "Weather spells do not convert orchard soils into coastal sand dunes.",
+      "C": "River flow depends on catchment snow/rain and basin hydrology rather than orchard weather.",
+      "D": "Mountain passes are landforms, not temporary features removed by a weather spell."
+    },
+    "source": "J&K Horticulture & Agrometeorology Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "horticulture", "kashmir"]
+  },
+  {
+    "id": "Q-000127",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following statements about intense localized downpours and flash floods in hilly/mountain valleys:\n1. Steep gradients and narrow channels can speed up surface runoff during heavy localized rain.\n2. Such events always occur as gentle, uniform drizzle across an entire division for weeks.\nWhich of the statements given above is/are correct?",
+    "options": {
+      "A": "Both 1 and 2",
+      "B": "2 only",
+      "C": "Neither 1 nor 2",
+      "D": "1 only"
+    },
+    "correct": "D",
+    "explanation": "Statement 1 is correct: steep slopes and narrow valleys concentrate rapid runoff. Statement 2 is false because flash-flood downpours are intense and localized rather than uniform division-wide drizzle over weeks.",
+    "option_notes": {
+      "A": "Statement 2 is incorrect; flash-flood rain is localized and intense rather than weeks of uniform drizzle.",
+      "B": "Statement 2 is false, whereas Statement 1 correctly notes steep-slope runoff effects.",
+      "C": "Statement 1 is correct regarding steep-slope runoff."
+    },
+    "source": "India Meteorological Department / Disaster & Geography Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "flash-floods", "himalayas"]
+  },
+  {
+    "id": "Q-000128",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "How does cloud cover and atmospheric moisture typically affect the day-night (diurnal) temperature range compared with clear, dry air?",
+    "options": {
+      "A": "Clouds and moisture tend to narrow the diurnal temperature range compared with clear, dry air",
+      "B": "Clouds always make daytime highs hotter and nighttime lows colder than clear skies",
+      "C": "Atmospheric moisture has no effect on nighttime heat retention",
+      "D": "Diurnal temperature range is unaffected by cloudiness"
+    },
+    "correct": "A",
+    "explanation": "Clear, dry conditions allow strong daytime heating and rapid nighttime cooling (wider diurnal range), while clouds and moisture moderate both ends (narrower range).",
+    "option_notes": {
+      "B": "Clear skies generally produce a wider day-night temperature swing than cloudy skies.",
+      "C": "Water vapor and clouds influence outgoing longwave radiation and temperature moderation.",
+      "D": "Cloudiness and humidity noticeably affect day-night temperature ranges."
+    },
+    "source": "NCERT Geography / Climatology Fundamentals",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "diurnal-range", "climatology"]
+  },
+  {
+    "id": "Q-000129",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Why does winter precipitation fall as snow at higher elevations while lower elevations may receive rain?",
+    "options": {
+      "A": "Snow only forms south of the Tropic of Cancer",
+      "B": "Air temperature drops with altitude, reaching or falling below freezing at higher elevations",
+      "C": "Air pressure increases sharply with height to freeze water",
+      "D": "Rain cannot physically fall on sloping ground"
+    },
+    "correct": "B",
+    "explanation": "Temperature generally decreases with altitude; where temperatures stay at or below freezing, precipitation reaches the surface as snow.",
+    "option_notes": {
+      "A": "Snowfall depends on temperature and moisture conditions, not being south of the Tropic of Cancer.",
+      "C": "Atmospheric pressure decreases—not increases—with altitude.",
+      "D": "Rain falls on slopes whenever air temperatures along the descent are above freezing."
+    },
+    "source": "NCERT Geography / Meteorology Basics",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "snowfall", "altitude"]
+  },
+  {
+    "id": "Q-000130",
+    "status": "active",
+    "is_free": false,
+    "topic_id": "jk-geography",
+    "month_id": null,
+    "question": "Consider the following statements regarding seasonal shifts in Jammu and Kashmir:\n1. Spring brings rising temperatures and gradual snowmelt in higher areas.\n2. Autumn marks a shift toward cooler conditions ahead of winter.\nWhich of the statements given above is/are correct?",
+    "options": {
+      "A": "1 only",
+      "B": "2 only",
+      "C": "Neither 1 nor 2",
+      "D": "Both 1 and 2"
+    },
+    "correct": "D",
+    "explanation": "Both statements are correct. Spring warms the region and initiates snowmelt, while autumn transitions temperatures downward toward winter.",
+    "option_notes": {
+      "A": "Statement 2 is also correct; autumn precedes winter with cooling temperatures.",
+      "B": "Statement 1 is also correct; spring warming begins snowmelt.",
+      "C": "Both statements accurately describe these seasonal transitions."
+    },
+    "source": "J&K Geography & Seasonal Reference",
+    "last_verified": "2026-11-29",
+    "difficulty": "hard",
+    "tags": ["climate", "seasons", "transitions"]
+  }
+]
