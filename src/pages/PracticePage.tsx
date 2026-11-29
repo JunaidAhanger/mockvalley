@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { QuestionPaletteSheet } from "../components/QuestionPaletteSheet";
+import { ReportErrorButton } from "../components/ReportErrorModal";
 import {
   checkIsPaid,
   fetchQuestionById,
@@ -363,6 +364,7 @@ export function PracticePage({ onOpenUpgrade }: PracticePageProps) {
                   {currentQuestion.difficulty}
                 </span>
                 <span className="qid-label">{currentQuestion.id}</span>
+                <ReportErrorButton questionId={currentQuestion.id} />
               </div>
 
               <p className="question-text">{currentQuestion.question}</p>

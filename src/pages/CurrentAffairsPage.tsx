@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { QuestionPaletteSheet } from "../components/QuestionPaletteSheet";
+import { ReportErrorButton } from "../components/ReportErrorModal";
 import {
   fetchCurrentAffairsMonths,
   fetchCurrentAffairsQuestionIds,
@@ -335,6 +336,7 @@ export function CurrentAffairsPage({ onOpenUpgrade }: CurrentAffairsPageProps) {
                   {currentQuestion.difficulty}
                 </span>
                 <span className="qid-label">{currentQuestion.id}</span>
+                <ReportErrorButton questionId={currentQuestion.id} />
               </div>
 
               <p className="question-text">{currentQuestion.question}</p>

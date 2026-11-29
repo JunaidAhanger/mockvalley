@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { ReportErrorButton } from "../components/ReportErrorModal";
 import {
   fetchCurrentAffairsMonths,
   fetchTopics,
@@ -747,6 +748,7 @@ export function ExamPage({ onOpenUpgrade }: ExamPageProps) {
                   Q{item.number} • {item.difficulty}
                 </span>
                 <span className={`outcome-tag outcome-${item.outcome}`}>{item.outcome}</span>
+                <ReportErrorButton questionId={item.question_id} />
               </div>
 
               <p className="question-text">{item.question}</p>
