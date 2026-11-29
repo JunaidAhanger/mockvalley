@@ -214,38 +214,29 @@ export function CurrentAffairsPage({ onOpenUpgrade }: CurrentAffairsPageProps) {
     <main className="page-container">
       <section className="controls-card" aria-label="Current affairs month and difficulty">
         <div className="topic-header-row">
-          <span className="field-label" style={{ marginBottom: 0 }}>
+          <label htmlFor="month-select" className="field-label" style={{ marginBottom: 0 }}>
             Current Affairs Month
-          </span>
+          </label>
           {selectedMonth && !selectedMonth.is_locked && (
             <span className="count-badge">{selectedMonth.question_count} questions</span>
           )}
         </div>
 
-        <div className="month-picker-list" role="tablist" aria-label="Select month">
-          {months.map((m) => {
-            const isSelected = m.id === selectedMonthId;
-            return (
-              <button
-                key={m.id}
-                type="button"
-                className={`month-chip ${isSelected ? "is-selected" : ""} ${
-                  m.is_locked ? "is-locked" : ""
-                }`}
-                onClick={() => handleSelectMonth(m.id)}
-                aria-pressed={isSelected}
-              >
-                <span className="month-chip-label">
-                  {m.is_locked && <span aria-hidden="true">🔒 </span>}
-                  {m.label}
-                </span>
-                <span className="month-chip-badge">
-                  {m.is_locked ? "Paid" : `${m.question_count} Qs`}
-                </span>
-              </button>
-            );
-          })}
-        </div>
+        <select
+          id="month-select"
+          className="topic-select"
+          style={{ marginTop: 6 }}
+          value={selectedMonthId}
+          onChange={(e) => handleSelectMonth(e.target.value)}
+        >
+          {months.map((m) => (
+            <option key={m.id} value={m.id}>
+              {m.is_locked
+                ? `🔒 ${m.label} (Paid)`
+                : `${m.label} (${m.question_count} Qs)`}
+            </option>
+          ))}
+        </select>
 
         {!isMonthLocked && (
           <div className="segmented-group" role="group" aria-label="Difficulty filter">
