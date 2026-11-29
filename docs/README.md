@@ -10,11 +10,11 @@ MockValley is a mobile-first Progressive Web App (PWA) built for JKSSB aspirants
 - `docs/DATA_FORMAT.md` — Plain-English guide to JSON structure and difficulty rules
 - `scripts/validate-data.ts` — Zod validator and coverage summary script
 - `scripts/import.ts` — Validates JSON and upserts topics, months, and questions into Supabase
-- `supabase/migrations/` — Database schema, Row Level Security policies, `is_paid()`, practice and current affairs RPCs, and free-quota enforcement
+- `supabase/migrations/` — Database schema, Row Level Security policies, `is_paid()`, `plans` & pass helpers, practice/free-quota RPCs, Current Affairs RPCs, `exam_sessions` & `app_settings` exam config (`exam_question_count`, `exam_duration_minutes`, `negative_marking_per_wrong`, `marks_per_correct`), and Exam Mode RPCs
 - `public/` — PWA icons and `offline.html` fallback page
 - `src/components/` — Reusable UI components (`BottomNav.tsx`, `QuestionPaletteSheet.tsx`)
-- `src/pages/` — App screens (`HomePage.tsx`, `LoginPage.tsx`, `PracticePage.tsx`, `CurrentAffairsPage.tsx`, `UpgradePage.tsx`, `ProfilePage.tsx`, `MyPlanPage.tsx`)
-- `src/lib/` — Supabase client setup (`supabase.ts`), types (`types.ts`), and RPC helpers (`practiceApi.ts`)
+- `src/pages/` — App screens (`HomePage.tsx`, `LoginPage.tsx`, `PracticePage.tsx`, `CurrentAffairsPage.tsx`, `ExamPage.tsx`, `UpgradePage.tsx`, `MyPlanPage.tsx`, `ProfilePage.tsx`)
+- `src/lib/` — Supabase client setup (`supabase.ts`), types (`types.ts`), practice/auth/CA helpers (`practiceApi.ts`), and exam helpers (`examApi.ts`)
 - `src/vite-env.d.ts` — Vite client type declarations for `import.meta.env`
 
 ## Run Locally

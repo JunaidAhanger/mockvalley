@@ -9,6 +9,7 @@ import {
 } from "./lib/practiceApi";
 import { isSupabaseConfigured } from "./lib/supabase";
 import { CurrentAffairsPage } from "./pages/CurrentAffairsPage";
+import { ExamPage } from "./pages/ExamPage";
 import { HomePage } from "./pages/HomePage";
 import { LoginPage } from "./pages/LoginPage";
 import { MyPlanPage } from "./pages/MyPlanPage";
@@ -66,13 +67,7 @@ export function App() {
   const handleSelectTab = (tab: NavTab) => {
     setScreenMode("nav");
     setActiveTab(tab);
-
-    if (tab === "home" || tab === "practice" || tab === "current-affairs" || tab === "profile") {
-      setPlaceholderNote(null);
-      return;
-    }
-
-    setPlaceholderNote("Timed Exam Mode will be built in a later step.");
+    setPlaceholderNote(null);
   };
 
   const renderScreen = () => {
@@ -135,6 +130,13 @@ export function App() {
         );
       }
       return <PracticePage onOpenUpgrade={() => setScreenMode("upgrade")} />;
+    }
+
+    if (activeTab === "exam") {
+      if (!user) {
+        return <LoginPage reasonMessage="Sign in with Google to take timed exams." />;
+      }
+      return <ExamPage onOpenUpgrade={() => setScreenMode("upgrade")} />;
     }
 
     if (activeTab === "profile") {
