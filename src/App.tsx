@@ -1,6 +1,8 @@
-import { useEffect, useState } from "react";
+import { Suspense, lazy, useEffect, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { BottomNav, type NavTab } from "./components/BottomNav";
+import { LegalLinksRow, type LegalDocKey } from "./components/LegalLinksRow";
+import { WelcomeModal, hasSeenWelcome, markWelcomeSeen } from "./components/WelcomeModal";
 import {
   checkIsPaid,
   ensureUserProfile,
@@ -8,24 +10,54 @@ import {
   onAuthStateChange,
 } from "./lib/practiceApi";
 import { isSupabaseConfigured } from "./lib/supabase";
-import { CurrentAffairsPage } from "./pages/CurrentAffairsPage";
-import { ExamPage } from "./pages/ExamPage";
 import { HomePage } from "./pages/HomePage";
 import { LoginPage } from "./pages/LoginPage";
-import { MyPlanPage } from "./pages/MyPlanPage";
-import { PracticePage } from "./pages/PracticePage";
-import { ProfilePage } from "./pages/ProfilePage";
-import { UpgradePage } from "./pages/UpgradePage";
 
-type ScreenMode = "nav" | "upgrade" | "plan";
+const PracticePage = lazy(() =>
+  import("./pages/PracticePage").then((m) => ({ default: m.PracticePage }))
+);
+const CurrentAffairsPage = lazy(() =>
+  import("./pages/CurrentAffairsPage").then((m) => ({ default: m.CurrentAffairsPage }))
+);
+const ExamPage = lazy(() =>
+  import("./pages/ExamPage").then((m) => ({ default: m.ExamPage }))
+);
+const ProfilePage = lazy(() =>
+  import("./pages/ProfilePage").then((m) => ({ default: m.ProfilePage }))
+);
+const UpgradePage = lazy(() =>
+  import("./pages/UpgradePage").then((m) => ({ default: m.UpgradePage }))
+);
+const MyPlanPage = lazy(() =>
+  import("./pages/MyPlanPage").then((m) => ({ default: m.MyPlanPage }))
+);
+const TermsPage = lazy(() =>
+  import("./pages/TermsPage").then((m) => ({ default: m.TermsPage }))
+);
+const PrivacyPage = lazy(() =>
+  import("./pages/PrivacyPage").then((m) => ({ default: m.PrivacyPage }))
+);
+const RefundPage = lazy(() =>
+  import("./pages/RefundPage").then((m) => ({ default: m.RefundPage }))
+);
+const ContactPage = lazy(() =>
+  import("./pages/ContactPage").then((m) => ({ default: m.ContactPage }))
+);
+const NotFoundPage = lazy(() =>
+  import("./pages/NotFoundPage").then((m) => ({ default: m.NotFoundPage }))
+);
+
+type ScreenMode = "nav" | "upgrade" | "plan" | "legal" | "not-found";
 
 export function App() {
   const [activeTab, setActiveTab] = useState<NavTab>("home");
   const [screenMode, setScreenMode] = useState<ScreenMode>("nav");
+  const [legalDoc, setLegalDoc] = useState<LegalDocKey>("terms");
+  const [showWelcome, setShowWelcome] = useState<boolean>(() => !hasSeenWelcome());
+
   const [user, setUser] = useState<User | null>(null);
   const [authLoading, setAuthLoading] = useState(true);
   const [isPaid, setIsPaid] = useState(false);
-  const [placeholderNote, setPlaceholderNote] = useState<string | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -64,10 +96,14 @@ export function App() {
     };
   }, []);
 
-  const handleSelectTab = (tab: NavTab) => {
-    setScreenMode("nav");
-    setActiveTab(tab);
-    setPlaceholderNote(null);
+  const handleOpenLegal = (doc: LegalDocKey) => {
+    setLegalDoc(doc);
+    setScreenMode("legal");
+  };
+
+  const handleDismissWelcome = () => {
+    markWelcomeSeen();
+    setShowWelcome(false);
   };
 
   const renderScreen = () => {
@@ -75,15 +111,41 @@ export function App() {
       return (
         <main className="page-container">
           <div className="state-card" role="status">
-            Checking session...
+            Checking your session...
           </div>
         </main>
       );
     }
 
+    if (screenMode === "not-found") {
+      return (
+        <NotFoundPage
+          onGoHome={() => {
+            setScreenMode("nav");
+            setActiveTab("home");
+          }}
+        />
+      );
+    }
+
+    if (screenMode === "legal") {
+      const backHandler = () => {
+        setScreenMode("nav");
+      };
+      if (legalDoc === "privacy") return <PrivacyPage onBack={backHandler} />;
+      if (legalDoc === "refund") return <RefundPage onBack={backHandler} />;
+      if (legalDoc === "contact") return <ContactPage onBack={backHandler} />;
+      return <TermsPage onBack={backHandler} />;
+    }
+
     if (screenMode === "plan") {
       if (!user) {
-        return <LoginPage reasonMessage="Sign in with Google to view or buy a pass." />;
+        return (
+          <LoginPage
+            reasonMessage="Sign in with Google to view or buy a pass."
+            onOpenLegal={handleOpenLegal}
+          />
+        );
       }
       return (
         <MyPlanPage
@@ -93,13 +155,19 @@ export function App() {
             setScreenMode("nav");
             setActiveTab("practice");
           }}
+          onOpenLegal={handleOpenLegal}
         />
       );
     }
 
     if (screenMode === "upgrade") {
       if (!user) {
-        return <LoginPage reasonMessage="Sign in with Google before viewing pass options." />;
+        return (
+          <LoginPage
+            reasonMessage="Sign in with Google before viewing pass options."
+            onOpenLegal={handleOpenLegal}
+          />
+        );
       }
       return (
         <UpgradePage
@@ -118,7 +186,12 @@ export function App() {
 
     if (activeTab === "current-affairs") {
       if (!user) {
-        return <LoginPage reasonMessage="Sign in with Google to view Current Affairs." />;
+        return (
+          <LoginPage
+            reasonMessage="Sign in with Google to view Current Affairs."
+            onOpenLegal={handleOpenLegal}
+          />
+        );
       }
       return <CurrentAffairsPage onOpenUpgrade={() => setScreenMode("upgrade")} />;
     }
@@ -126,7 +199,10 @@ export function App() {
     if (activeTab === "practice") {
       if (!user) {
         return (
-          <LoginPage reasonMessage="Sign in with Google to start practicing by topic." />
+          <LoginPage
+            reasonMessage="Sign in with Google to start practicing by topic."
+            onOpenLegal={handleOpenLegal}
+          />
         );
       }
       return <PracticePage onOpenUpgrade={() => setScreenMode("upgrade")} />;
@@ -134,14 +210,24 @@ export function App() {
 
     if (activeTab === "exam") {
       if (!user) {
-        return <LoginPage reasonMessage="Sign in with Google to take timed exams." />;
+        return (
+          <LoginPage
+            reasonMessage="Sign in with Google to take timed exams."
+            onOpenLegal={handleOpenLegal}
+          />
+        );
       }
       return <ExamPage onOpenUpgrade={() => setScreenMode("upgrade")} />;
     }
 
     if (activeTab === "profile") {
       if (!user) {
-        return <LoginPage reasonMessage="Sign in with Google to view your profile." />;
+        return (
+          <LoginPage
+            reasonMessage="Sign in with Google to view your profile."
+            onOpenLegal={handleOpenLegal}
+          />
+        );
       }
       return (
         <ProfilePage
@@ -152,7 +238,15 @@ export function App() {
       );
     }
 
-    return <HomePage onOpenSection={handleSelectTab} statusMessage={placeholderNote} />;
+    return (
+      <HomePage
+        onOpenSection={(tab) => {
+          setScreenMode("nav");
+          setActiveTab(tab);
+        }}
+        statusMessage={null}
+      />
+    );
   };
 
   return (
@@ -166,11 +260,30 @@ export function App() {
         </div>
       )}
 
-      {renderScreen()}
+      <Suspense
+        fallback={
+          <main className="page-container">
+            <div className="state-card" role="status">
+              Loading screen...
+            </div>
+          </main>
+        }
+      >
+        {renderScreen()}
+      </Suspense>
+
+      <footer className="app-footer">
+        <LegalLinksRow onOpenDoc={handleOpenLegal} />
+      </footer>
+
+      <WelcomeModal isOpen={showWelcome} onDismiss={handleDismissWelcome} />
 
       <BottomNav
         activeTab={screenMode === "nav" ? activeTab : "profile"}
-        onSelectTab={handleSelectTab}
+        onSelectTab={(tab) => {
+          setScreenMode("nav");
+          setActiveTab(tab);
+        }}
       />
     </div>
   );

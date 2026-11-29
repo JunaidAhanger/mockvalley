@@ -984,3 +984,111 @@ body {
   font-size: 0.86rem;
   color: var(--muted);
 }
+/* === Task 9: Error Reporting, Legal Pages, Welcome & Accessibility === */
+
+.report-err-btn {
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: #334155;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.error-textarea {
+  width: 100%;
+  min-height: 96px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.review-disclaimer {
+  background: #fffbeb;
+  border: 1px solid #f59e0b;
+  color: #78350f;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  margin-bottom: 12px;
+}
+
+.legal-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.legal-card h2 {
+  margin: 14px 0 4px;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.legal-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #334155;
+}
+
+.app-footer {
+  padding: 8px 16px 16px;
+}
+
+.app-footer-links,
+.inline-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.link-pill-btn {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--primary-dark);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.welcome-section {
+  margin-top: 12px;
+}
+
+.welcome-section h3 {
+  margin: 0 0 4px;
+  font-size: 0.96rem;
+}
+
+.welcome-section p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #334155;
+}
+
+@media (max-width: 360px) {
+  .segment-btn,
+  .palette-trigger-btn,
+  .sheet-close-btn,
+  .mark-btn,
+  .clear-btn,
+  .submit-top-btn {
+    min-height: 44px;
+  }
+}
